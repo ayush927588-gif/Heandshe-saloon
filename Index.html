@@ -1,0 +1,1369 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>He & She A+ Professional Unisex Salon | Best Unisex Salon in Doom Dooma</title>
+  <meta name="description" content="He & She A+ Professional Unisex Salon is a family-friendly unisex salon and beauty parlour in Doom Dooma, established in 2019, located at K P Road, Soleman Complex, Doom Dooma, Assam 786151. Book hair, skin, Korean spa, balayage, and bridal services online." />
+  <meta name="keywords" content="Best Unisex Salon in Doom Dooma, Beauty Parlour in Doom Dooma, Professional Salon in Doom Dooma, Hair Salon in Doom Dooma, He & She A+ Professional Unisex Salon" />
+
+  <!-- Local Business SEO Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HairSalon",
+    "name": "He & She A+ Professional Unisex Salon",
+    "foundingDate": "2019",
+    "telephone": "+91-69009-06440",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "K P Road, Soleman Complex",
+      "addressLocality": "Doom Dooma",
+      "addressRegion": "Assam",
+      "postalCode": "786151",
+      "addressCountry": "IN"
+    },
+    "openingHours": "Mo-Su 09:30-19:00"
+  }
+  </script>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            obsidian: '#0B0B0E',
+            charcoal: '#141419',
+            card: '#1B1B22',
+            gold: '#D4AF37',
+            goldLight: '#E8CD74',
+            goldMuted: '#B59430'
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body {
+      background-color: #0B0B0E;
+      color: #F4F4F6;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+    .gold-gradient {
+      background: linear-gradient(135deg, #C8A236 0%, #EAD07A 50%, #B89128 100%);
+    }
+    .gold-text {
+      background: linear-gradient(135deg, #D4AF37 0%, #F3DC8D 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .glass-nav {
+      background: rgba(11, 11, 14, 0.92);
+      backdrop-filter: blur(12px);
+    }
+    ::-webkit-scrollbar { width: 8px; }
+    ::-webkit-scrollbar-track { background: #0B0B0E; }
+    ::-webkit-scrollbar-thumb { background: #2D2D38; border-radius: 4px; }
+    ::-webkit-scrollbar-thumb:hover { background: #D4AF37; }
+  </style>
+</head>
+<body class="antialiased selection:bg-gold selection:text-black">
+
+  <!-- ==================== NAVIGATION BAR ==================== -->
+  <header class="sticky top-0 z-40 glass-nav border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <!-- ORIGINAL LOGO (UNMODIFIED) -->
+      <a href="#home" onclick="switchView('public')" class="flex items-center gap-3">
+        <img src="logo.png" alt="He & She A+ Professional Unisex Salon" onerror="this.style.display='none'; document.getElementById('logo-fallback').classList.remove('hidden');" class="h-14 w-auto object-contain" />
+        <div id="logo-fallback" class="hidden flex items-center gap-2.5">
+          <div class="w-11 h-11 rounded-full border border-gold flex items-center justify-center font-serif font-bold text-gold text-lg">H&S</div>
+          <div>
+            <span class="font-serif font-bold text-xl tracking-wide text-white block leading-none">HE & SHE A+</span>
+            <span class="text-[10px] tracking-[0.2em] text-gold uppercase">Professional Unisex Salon</span>
+          </div>
+        </div>
+      </a>
+
+      <!-- Desktop Menu -->
+      <nav class="hidden lg:flex items-center gap-7 text-sm font-medium text-zinc-300">
+        <a href="#home" onclick="switchView('public')" class="hover:text-gold transition">Home</a>
+        <a href="#about" onclick="switchView('public')" class="hover:text-gold transition">About Us</a>
+        <a href="#services" onclick="switchView('public')" class="hover:text-gold transition">Services & Pricing</a>
+        <a href="#offers" onclick="switchView('public')" class="hover:text-gold transition">Special Offers</a>
+        <a href="#reviews" onclick="switchView('public')" class="hover:text-gold transition">Google Reviews</a>
+        <a href="#contact" onclick="switchView('public')" class="hover:text-gold transition">Location & Contact</a>
+      </nav>
+
+      <!-- Action Buttons -->
+      <div class="hidden sm:flex items-center gap-3">
+        <button onclick="openCustomerPortal()" class="px-4 py-2 rounded-full border border-white/15 text-xs font-semibold text-zinc-200 hover:border-gold hover:text-gold transition">
+          Customer Portal
+        </button>
+        <button onclick="openAdminPortal()" class="px-3.5 py-2 rounded-full border border-white/10 bg-white/5 text-xs font-medium text-zinc-400 hover:text-white transition">
+          Staff Admin
+        </button>
+        <a href="#booking" onclick="switchView('public')" class="px-5 py-2.5 rounded-full gold-gradient text-black font-bold text-xs uppercase tracking-wider shadow-lg hover:opacity-95 transition">
+          Book Now
+        </a>
+      </div>
+
+      <!-- Mobile Menu Toggle -->
+      <button onclick="toggleMobileMenu()" class="lg:hidden p-2 text-zinc-200 hover:text-gold" aria-label="Menu">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-charcoal border-b border-white/10 px-6 py-5 space-y-3">
+      <a href="#home" onclick="switchView('public'); toggleMobileMenu()" class="block py-1.5 text-zinc-200 hover:text-gold">Home</a>
+      <a href="#about" onclick="switchView('public'); toggleMobileMenu()" class="block py-1.5 text-zinc-200 hover:text-gold">About Us</a>
+      <a href="#services" onclick="switchView('public'); toggleMobileMenu()" class="block py-1.5 text-zinc-200 hover:text-gold">Services & Pricing</a>
+      <a href="#offers" onclick="switchView('public'); toggleMobileMenu()" class="block py-1.5 text-zinc-200 hover:text-gold">Special Offers</a>
+      <a href="#reviews" onclick="switchView('public'); toggleMobileMenu()" class="block py-1.5 text-zinc-200 hover:text-gold">Google Reviews</a>
+      <a href="#contact" onclick="switchView('public'); toggleMobileMenu()" class="block py-1.5 text-zinc-200 hover:text-gold">Location & Contact</a>
+      <div class="pt-3 border-t border-white/10 grid grid-cols-2 gap-2.5">
+        <button onclick="openCustomerPortal(); toggleMobileMenu()" class="py-2.5 rounded-lg border border-white/20 text-xs font-semibold">Customer Portal</button>
+        <button onclick="openAdminPortal(); toggleMobileMenu()" class="py-2.5 rounded-lg bg-white/10 text-xs font-semibold">Admin Login</button>
+      </div>
+      <a href="#booking" onclick="switchView('public'); toggleMobileMenu()" class="block text-center py-3 rounded-lg gold-gradient text-black font-bold text-sm">Book Appointment</a>
+    </div>
+  </header>
+
+  <!-- ==================== MAIN CUSTOMER WEBSITE VIEW ==================== -->
+  <main id="public-view">
+
+    <!-- HERO SECTION -->
+    <section id="home" class="relative overflow-hidden border-b border-white/10">
+      <div class="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(212,175,55,0.14),transparent_55%)] pointer-events-none"></div>
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24 grid lg:grid-cols-12 gap-12 items-center">
+        <div class="lg:col-span-7 space-y-6">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-gold/10 border border-gold/30 text-gold text-xs font-semibold tracking-wider uppercase">
+            <span>Est. 2019</span>
+            <span>•</span>
+            <span>K P Road, Soleman Complex, Doom Dooma</span>
+          </div>
+          <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight text-white">
+            He & She A+ <span class="gold-text block">Professional Unisex Salon</span>
+          </h1>
+          <p id="hero-desc" class="text-zinc-300 text-base sm:text-lg leading-relaxed max-w-2xl">
+            He & She A+ Professional Unisex Salon is a family-friendly unisex salon and beauty parlour in Doom Dooma, established in 2019. Experience signature hair transformations, Korean spa rituals, skin therapies, and bridal artistry at K P Road, Soleman Complex.
+          </p>
+
+          <div class="flex flex-wrap items-center gap-4 pt-2">
+            <a href="#booking" class="px-7 py-3.5 rounded-full gold-gradient text-black font-bold text-sm uppercase tracking-wider shadow-xl hover:opacity-95 transition">
+              Book Appointment
+            </a>
+            <a href="#services" class="px-7 py-3.5 rounded-full border border-white/20 hover:border-gold text-white hover:text-gold font-semibold text-sm transition">
+              Explore Services
+            </a>
+            <a href="https://wa.me/916900906440?text=Hello%20He%20%26%20She%20A%2B%20Salon%20Doom%20Dooma%2C%20I%20would%20like%20to%20enquire%20about%20an%20appointment." target="_blank" rel="noopener" class="inline-flex items-center gap-2 px-5 py-3.5 rounded-full bg-emerald-600/20 border border-emerald-500/40 text-emerald-300 hover:bg-emerald-600/30 text-sm font-semibold transition">
+              <span>WhatsApp Us</span>
+            </a>
+          </div>
+
+          <div class="grid grid-cols-3 gap-4 pt-6 border-t border-white/10 max-w-lg">
+            <div>
+              <p class="font-serif text-2xl sm:text-3xl font-bold text-gold">2019</p>
+              <p class="text-xs text-zinc-400">Established</p>
+            </div>
+            <div>
+              <p class="font-serif text-2xl sm:text-3xl font-bold text-gold">Doom Dooma</p>
+              <p class="text-xs text-zinc-400">K P Road, Soleman Complex</p>
+            </div>
+            <div>
+              <p class="font-serif text-2xl sm:text-3xl font-bold text-gold">7 PM</p>
+              <p class="text-xs text-zinc-400">Daily Closing Time</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Right Showcase Card -->
+        <div class="lg:col-span-5">
+          <div class="bg-card border border-gold/25 rounded-3xl p-6 sm:p-8 shadow-2xl space-y-6 relative">
+            <div class="flex items-center justify-between border-b border-white/10 pb-4">
+              <div>
+                <p class="text-xs uppercase tracking-widest text-gold font-semibold">Featured Packages</p>
+                <h2 class="font-serif text-2xl font-bold text-white mt-0.5">Popular Treatments</h2>
+              </div>
+              <span class="px-3 py-1 rounded-full bg-emerald-500/15 text-emerald-400 text-xs font-semibold">Open • Closes 7 PM</span>
+            </div>
+
+            <div class="space-y-3.5">
+              <div class="p-3.5 rounded-xl bg-obsidian/80 border border-white/5 flex items-center justify-between">
+                <div>
+                  <p class="font-semibold text-white text-sm">Hair Spa (20% Off)</p>
+                  <p class="text-xs text-zinc-400">Deep nourishment & scalp therapy</p>
+                </div>
+                <span class="font-bold text-gold text-sm">₹799</span>
+              </div>
+              <div class="p-3.5 rounded-xl bg-obsidian/80 border border-white/5 flex items-center justify-between">
+                <div>
+                  <p class="font-semibold text-white text-sm">Balayage (2-Step French)</p>
+                  <p class="text-xs text-zinc-400">Natural-looking custom hair color</p>
+                </div>
+                <span class="font-bold text-gold text-sm">From ₹1,999</span>
+              </div>
+              <div class="p-3.5 rounded-xl bg-obsidian/80 border border-white/5 flex items-center justify-between">
+                <div>
+                  <p class="font-semibold text-white text-sm">Hair Straightening</p>
+                  <p class="text-xs text-zinc-400">Sleek, frizz-free finish</p>
+                </div>
+                <span class="font-bold text-gold text-sm">₹2,999 only</span>
+              </div>
+              <div class="p-3.5 rounded-xl bg-obsidian/80 border border-white/5 flex items-center justify-between">
+                <div>
+                  <p class="font-semibold text-white text-sm">Brotox / Hair Botox</p>
+                  <p class="text-xs text-zinc-400">Intense hair fiber restoration</p>
+                </div>
+                <span class="font-bold text-gold text-sm">₹3,999</span>
+              </div>
+              <div class="p-3.5 rounded-xl bg-obsidian/80 border border-white/5 flex items-center justify-between">
+                <div>
+                  <p class="font-semibold text-white text-sm">Nanoplastia Treatment</p>
+                  <p class="text-xs text-zinc-400">Organic amino-acid smoothing</p>
+                </div>
+                <span class="font-bold text-gold text-sm">₹5,999 only</span>
+              </div>
+            </div>
+
+            <a href="#booking" class="block w-full text-center py-3.5 rounded-xl gold-gradient text-black font-bold text-sm hover:opacity-95 transition">
+              Reserve Your Slot Today
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SPECIAL OFFERS BANNER -->
+    <section id="offers" class="py-12 bg-charcoal border-b border-white/10">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between mb-8 gap-4">
+          <div>
+            <p class="text-gold text-xs uppercase tracking-widest font-semibold">Limited-Period Salon Deals</p>
+            <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white mt-1">Special Offers & Signature Packages</h2>
+          </div>
+          <p class="text-sm text-zinc-400">Available at our Doom Dooma Salon</p>
+        </div>
+        <div id="offers-grid" class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5"></div>
+      </div>
+    </section>
+
+    <!-- ABOUT US & WHY CHOOSE US -->
+    <section id="about" class="py-16 md:py-20 border-b border-white/10">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-12 items-start">
+        <div class="lg:col-span-6 space-y-5">
+          <p class="text-gold text-xs uppercase tracking-widest font-semibold">Our Story • Since 2019</p>
+          <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white">About He & She A+ Professional Unisex Salon</h2>
+          <p id="about-text" class="text-zinc-300 leading-relaxed text-sm sm:text-base">
+            Established in 2019 at K P Road, Soleman Complex, Doom Dooma, Assam – 786151, He & She A+ Professional Unisex Salon is a trusted family-friendly unisex salon and beauty parlour dedicated to modern hair, skin, Korean spa, and bridal care.
+          </p>
+          <div class="grid sm:grid-cols-2 gap-4 pt-2">
+            <div class="p-5 rounded-2xl bg-card border border-white/10">
+              <h3 class="font-serif text-xl font-bold text-gold mb-2">Our Mission</h3>
+              <p class="text-xs sm:text-sm text-zinc-300 leading-relaxed">
+                To deliver hygienic, personalized, and modern hair, skin, Korean spa, and bridal artistry using genuine professional products for men, women, and families in Doom Dooma.
+              </p>
+            </div>
+            <div class="p-5 rounded-2xl bg-card border border-white/10">
+              <h3 class="font-serif text-xl font-bold text-gold mb-2">Our Vision</h3>
+              <p class="text-xs sm:text-sm text-zinc-300 leading-relaxed">
+                To be Doom Dooma's most loved unisex beauty destination, combining skilled stylists, transparent pricing, and effortless online booking.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-6 space-y-5">
+          <p class="text-gold text-xs uppercase tracking-widest font-semibold">Why Choose Us</p>
+          <h3 class="font-serif text-3xl font-bold text-white">The He & She A+ Standard</h3>
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div class="p-5 rounded-2xl bg-card border border-white/10 space-y-1.5">
+              <span class="text-gold font-bold text-sm">01. Family-Friendly Unisex Care</span>
+              <p class="text-xs text-zinc-400">Dedicated grooming, hair, skin, and bridal services tailored for both men and women.</p>
+            </div>
+            <div class="p-5 rounded-2xl bg-card border border-white/10 space-y-1.5">
+              <span class="text-gold font-bold text-sm">02. Advanced Korean & Hair Rituals</span>
+              <p class="text-xs text-zinc-400">Specialized Korean Hair Spa, Korean Facial, Nanoplastia, Brotox, and French Balayage.</p>
+            </div>
+            <div class="p-5 rounded-2xl bg-card border border-white/10 space-y-1.5">
+              <span class="text-gold font-bold text-sm">03. Transparent Pricing</span>
+              <p class="text-xs text-zinc-400">Clear package pricing starting from ₹799 Hair Spa to complete Bridal & Event makeovers.</p>
+            </div>
+            <div class="p-5 rounded-2xl bg-card border border-white/10 space-y-1.5">
+              <span class="text-gold font-bold text-sm">04. Zero-Wait Online Booking</span>
+              <p class="text-xs text-zinc-400">Real-time time-slot reservations at our K P Road, Soleman Complex salon.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- COMPLETE SERVICES & PRICING SECTION -->
+    <section id="services" class="py-16 md:py-20 bg-charcoal/60 border-b border-white/10">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-10 space-y-3">
+          <p class="text-gold text-xs uppercase tracking-widest font-semibold">Complete Service Menu</p>
+          <h2 class="font-serif text-3xl sm:text-5xl font-bold text-white">Beauty Salon, Hairdresser & Tanning Services</h2>
+          <p class="text-zinc-400 text-sm">Select any category below or search for a treatment to view details, duration, pricing, and instant booking.</p>
+        </div>
+
+        <!-- Search & Category Filter Bar -->
+        <div class="flex flex-col md:flex-row items-stretch md:items-center justify-between gap-4 mb-8">
+          <div id="category-tabs" class="flex flex-wrap gap-2"></div>
+          <input
+            type="text"
+            id="service-search"
+            oninput="renderServices()"
+            placeholder="Search service (e.g., Balayage, Korean, Bridal, Spa)..."
+            class="px-4 py-2.5 rounded-xl bg-obsidian border border-white/15 text-sm text-white placeholder-zinc-500 focus:border-gold outline-none md:w-80"
+          />
+        </div>
+
+        <!-- Services Grid -->
+        <div id="services-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+      </div>
+    </section>
+
+    <!-- REAL-TIME ONLINE APPOINTMENT BOOKING SYSTEM -->
+    <section id="booking" class="py-16 md:py-20 border-b border-white/10">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-10 space-y-2">
+          <p class="text-gold text-xs uppercase tracking-widest font-semibold">Real-Time Scheduling</p>
+          <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white">Book Your Appointment Online</h2>
+          <p class="text-sm text-zinc-400">Doom Dooma Branch (K P Road, Soleman Complex) • Open Daily until 7:00 PM</p>
+        </div>
+
+        <form id="booking-form" onsubmit="submitBooking(event)" class="bg-card border border-gold/25 rounded-3xl p-6 sm:p-10 shadow-2xl space-y-6">
+          <div id="booking-alert" class="hidden p-4 rounded-xl text-sm"></div>
+
+          <div class="grid sm:grid-cols-2 gap-5">
+            <div>
+              <label class="block text-xs font-semibold uppercase tracking-wider text-zinc-300 mb-2">Customer Name *</label>
+              <input type="text" id="book-name" required placeholder="Your full name" class="w-full px-4 py-3 rounded-xl bg-obsidian border border-white/15 text-sm text-white focus:border-gold outline-none" />
+            </div>
+            <div>
+              <label class="block text-xs font-semibold uppercase tracking-wider text-zinc-300 mb-2">Phone Number (WhatsApp) *</label>
+              <input type="tel" id="book-phone" required placeholder="10-digit mobile number" class="w-full px-4 py-3 rounded-xl bg-obsidian border border-white/15 text-sm text-white focus:border-gold outline-none" />
+            </div>
+            <div>
+              <label class="block text-xs font-semibold uppercase tracking-wider text-zinc-300 mb-2">Branch *</label>
+              <select id="book-branch" onchange="renderTimeSlots()" class="w-full px-4 py-3 rounded-xl bg-obsidian border border-white/15 text-sm text-white focus:border-gold outline-none"></select>
+            </div>
+            <div>
+              <label class="block text-xs font-semibold uppercase tracking-wider text-zinc-300 mb-2">Select Service *</label>
+              <select id="book-service" class="w-full px-4 py-3 rounded-xl bg-obsidian border border-white/15 text-sm text-white focus:border-gold outline-none"></select>
+            </div>
+            <div class="sm:col-span-2">
+              <label class="block text-xs font-semibold uppercase tracking-wider text-zinc-300 mb-2">Preferred Date *</label>
+              <input type="date" id="book-date" required onchange="renderTimeSlots()" class="w-full px-4 py-3 rounded-xl bg-obsidian border border-white/15 text-sm text-white focus:border-gold outline-none" />
+            </div>
+          </div>
+
+          <!-- Dynamic Slot Selector -->
+          <div>
+            <div class="flex items-center justify-between mb-2.5">
+              <label class="block text-xs font-semibold uppercase tracking-wider text-zinc-300">Select Available Time Slot *</label>
+              <span class="text-xs text-zinc-400">Booked slots are automatically disabled</span>
+            </div>
+            <div id="slots-container" class="grid grid-cols-3 sm:grid-cols-5 gap-2.5"></div>
+            <input type="hidden" id="book-slot" required />
+          </div>
+
+          <div>
+            <label class="block text-xs font-semibold uppercase tracking-wider text-zinc-300 mb-2">Additional Message (Optional)</label>
+            <textarea id="book-notes" rows="2" placeholder="Mention hair length, skin preferences, or bridal event date..." class="w-full px-4 py-3 rounded-xl bg-obsidian border border-white/15 text-sm text-white focus:border-gold outline-none"></textarea>
+          </div>
+
+          <button type="submit" class="w-full py-4 rounded-xl gold-gradient text-black font-bold text-sm uppercase tracking-wider shadow-lg hover:opacity-95 transition">
+            Confirm Appointment Booking
+          </button>
+        </form>
+
+        <!-- Booking Confirmation Card -->
+        <div id="booking-receipt" class="hidden mt-6 bg-card border border-emerald-500/40 rounded-3xl p-6 sm:p-8 text-center space-y-4">
+          <div class="w-14 h-14 rounded-full bg-emerald-500/20 text-emerald-400 flex items-center justify-center mx-auto text-2xl font-bold">✓</div>
+          <h3 class="font-serif text-2xl font-bold text-white">Appointment Booked!</h3>
+          <p class="text-xs text-zinc-400">Booking Reference: <span id="receipt-code" class="font-mono text-gold font-bold"></span></p>
+          <div id="receipt-details" class="bg-obsidian p-4 rounded-xl text-left text-sm space-y-1.5 border border-white/10 max-w-md mx-auto"></div>
+          <div class="flex flex-wrap justify-center gap-3 pt-2">
+            <a id="receipt-whatsapp-btn" href="#" target="_blank" rel="noopener" class="px-6 py-3 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-semibold text-sm transition">
+              Send WhatsApp Confirmation
+            </a>
+            <button onclick="resetBookingForm()" class="px-6 py-3 rounded-xl border border-white/20 text-zinc-200 text-sm hover:border-gold transition">
+              Book Another Slot
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- OFFICIAL GOOGLE BUSINESS PROFILE REVIEWS INTEGRATION -->
+    <section id="reviews" class="py-16 md:py-20 bg-charcoal/60 border-b border-white/10">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-6">
+        <p class="text-gold text-xs uppercase tracking-widest font-semibold">Google Business Profile</p>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white">Verified Customer Feedback on Google</h2>
+        <p class="text-zinc-300 text-sm max-w-2xl mx-auto leading-relaxed">
+          We value authentic feedback from our guests in Doom Dooma. View our live Google Business Profile ratings or share your salon experience directly on Google.
+        </p>
+
+        <div class="bg-card border border-white/10 rounded-3xl p-8 max-w-2xl mx-auto space-y-5">
+          <div class="flex items-center justify-center gap-2 text-gold text-2xl" aria-label="Google Rating">
+            <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+          </div>
+          <h3 class="font-serif text-2xl font-bold text-white">He & She A+ Professional Unisex Salon</h3>
+          <p class="text-xs text-zinc-400">K P Road, Soleman Complex, Doom Dooma, Assam 786151</p>
+          <div class="flex flex-wrap justify-center gap-4 pt-2">
+            <a href="https://www.google.com/search?q=He+%26+She+A%2B+Professional+Unisex+Salon+Doom+Dooma" target="_blank" rel="noopener" class="px-6 py-3 rounded-full gold-gradient text-black font-bold text-xs uppercase tracking-wider hover:opacity-95 transition">
+              Write a Google Review
+            </a>
+            <a href="https://www.google.com/maps/search/?api=1&query=He+%26+She+A%2B+Professional+Unisex+Salon+K+P+Road+Soleman+Complex+Doom+Dooma+Assam+786151" target="_blank" rel="noopener" class="px-6 py-3 rounded-full border border-white/20 text-white hover:border-gold text-xs font-semibold uppercase tracking-wider transition">
+              View Google Business Profile
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DOOM DOOMA LOCATION, GOOGLE MAPS & CONTACT SECTION -->
+    <section id="contact" class="py-16 md:py-20">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-12 space-y-2">
+          <p class="text-gold text-xs uppercase tracking-widest font-semibold">Visit Us</p>
+          <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white">Doom Dooma Branch & Contact Details</h2>
+        </div>
+
+        <div class="grid lg:grid-cols-12 gap-8 items-stretch">
+          <div id="branches-grid" class="lg:col-span-5 flex flex-col justify-center"></div>
+
+          <!-- Google Maps Embed for Doom Dooma Branch -->
+          <div class="lg:col-span-7 rounded-3xl overflow-hidden border border-white/15 min-h-[320px] bg-card">
+            <iframe
+              title="He & She A+ Professional Unisex Salon Doom Dooma Location"
+              src="https://www.google.com/maps?q=K+P+Road,+Soleman+Complex,+Doom+Dooma,+Assam+786151&output=embed"
+              class="w-full h-full min-h-[320px] border-0"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==================== SEPARATE CUSTOMER DASHBOARD VIEW ==================== -->
+  <section id="customer-view" class="hidden min-h-screen py-12 px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto">
+    <div class="flex flex-wrap items-center justify-between gap-4 pb-6 border-b border-white/10 mb-8">
+      <div>
+        <span class="text-xs uppercase tracking-widest text-gold font-semibold">Customer Portal</span>
+        <h1 class="font-serif text-3xl font-bold text-white">My Salon Dashboard</h1>
+      </div>
+      <div class="flex items-center gap-3">
+        <button onclick="switchView('public')" class="px-4 py-2 rounded-xl border border-white/15 text-xs font-semibold hover:border-gold">← Back to Website</button>
+        <button id="cust-logout-btn" onclick="customerLogout()" class="hidden px-4 py-2 rounded-xl bg-red-500/20 text-red-300 text-xs font-semibold">Logout</button>
+      </div>
+    </div>
+
+    <!-- Customer Login / Register Box -->
+    <div id="customer-auth-box" class="max-w-md mx-auto bg-card border border-white/15 rounded-3xl p-8 space-y-5">
+      <h2 class="font-serif text-2xl font-bold text-white text-center">Customer Sign In / Register</h2>
+      <p class="text-xs text-zinc-400 text-center">Access your upcoming appointments, booking history, and profile.</p>
+      <form onsubmit="customerLogin(event)" class="space-y-4">
+        <div>
+          <label class="block text-xs text-zinc-300 mb-1.5">Full Name *</label>
+          <input type="text" id="cust-login-name" required placeholder="Enter your name" class="w-full px-4 py-3 rounded-xl bg-obsidian border border-white/15 text-sm text-white outline-none focus:border-gold" />
+        </div>
+        <div>
+          <label class="block text-xs text-zinc-300 mb-1.5">Registered Phone Number *</label>
+          <input type="tel" id="cust-login-phone" required placeholder="e.g., 9876543210" class="w-full px-4 py-3 rounded-xl bg-obsidian border border-white/15 text-sm text-white outline-none focus:border-gold" />
+        </div>
+        <button type="submit" class="w-full py-3.5 rounded-xl gold-gradient text-black font-bold text-sm">Continue to Dashboard</button>
+      </form>
+    </div>
+
+    <!-- Logged-In Customer Content -->
+    <div id="customer-dashboard-content" class="hidden space-y-8">
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="bg-card border border-white/10 rounded-2xl p-6 space-y-3">
+          <h3 class="font-serif text-xl font-bold text-gold">My Profile</h3>
+          <p class="text-sm text-zinc-300">Name: <strong id="cust-profile-name" class="text-white"></strong></p>
+          <p class="text-sm text-zinc-300">Phone: <strong id="cust-profile-phone" class="text-white"></strong></p>
+          <div class="pt-2 flex gap-2">
+            <a href="#booking" onclick="switchView('public')" class="px-4 py-2 rounded-lg gold-gradient text-black font-bold text-xs">New Booking</a>
+            <a href="https://wa.me/916900906440" target="_blank" rel="noopener" class="px-4 py-2 rounded-lg bg-emerald-600/20 text-emerald-300 border border-emerald-500/30 text-xs font-semibold">WhatsApp Salon</a>
+          </div>
+        </div>
+        <div class="bg-card border border-white/10 rounded-2xl p-6 flex flex-col justify-center">
+          <p class="text-xs text-zinc-400 uppercase">Upcoming Appointments</p>
+          <p id="cust-upcoming-count" class="font-serif text-4xl font-bold text-gold mt-1">0</p>
+        </div>
+        <div class="bg-card border border-white/10 rounded-2xl p-6 flex flex-col justify-center">
+          <p class="text-xs text-zinc-400 uppercase">Total Visits / Bookings</p>
+          <p id="cust-total-count" class="font-serif text-4xl font-bold text-white mt-1">0</p>
+        </div>
+      </div>
+
+      <div class="bg-card border border-white/10 rounded-2xl p-6">
+        <h3 class="font-serif text-2xl font-bold text-white mb-4">My Appointment History & Status</h3>
+        <div id="cust-appointments-list" class="space-y-3"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SEPARATE ADMIN DASHBOARD VIEW (MAX 4 ADMINS) ==================== -->
+  <section id="admin-view" class="hidden min-h-screen py-12 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+    <div class="flex flex-wrap items-center justify-between gap-4 pb-6 border-b border-white/10 mb-8">
+      <div>
+        <span class="text-xs uppercase tracking-widest text-gold font-semibold">Restricted Access • Max 4 Admins</span>
+        <h1 class="font-serif text-3xl font-bold text-white">Salon Admin Management Panel</h1>
+      </div>
+      <div class="flex items-center gap-3">
+        <button onclick="switchView('public')" class="px-4 py-2 rounded-xl border border-white/15 text-xs font-semibold hover:border-gold">← View Live Website</button>
+        <button id="admin-logout-btn" onclick="adminLogout()" class="hidden px-4 py-2 rounded-xl bg-red-500/20 text-red-300 text-xs font-semibold">Admin Logout</button>
+      </div>
+    </div>
+
+    <!-- Admin Login Gate -->
+    <div id="admin-login-box" class="max-w-md mx-auto bg-card border border-gold/30 rounded-3xl p-8 space-y-5">
+      <h2 class="font-serif text-2xl font-bold text-white text-center">Authorised Admin Login</h2>
+      <p class="text-xs text-zinc-400 text-center">Restricted to a maximum of 4 authorised salon administrators.</p>
+      <div id="admin-login-error" class="hidden p-3 rounded-lg bg-red-950/70 border border-red-500/40 text-red-200 text-xs"></div>
+      <form onsubmit="adminLogin(event)" class="space-y-4">
+        <div>
+          <label class="block text-xs text-zinc-300 mb-1.5">Admin Username / Phone *</label>
+          <input type="text" id="admin-user-input" required placeholder="e.g., 6900906440" class="w-full px-4 py-3 rounded-xl bg-obsidian border border-white/15 text-sm text-white outline-none focus:border-gold" />
+        </div>
+        <div>
+          <label class="block text-xs text-zinc-300 mb-1.5">Password *</label>
+          <input type="password" id="admin-pass-input" required placeholder="Enter admin password" class="w-full px-4 py-3 rounded-xl bg-obsidian border border-white/15 text-sm text-white outline-none focus:border-gold" />
+        </div>
+        <button type="submit" class="w-full py-3.5 rounded-xl gold-gradient text-black font-bold text-sm">Secure Sign In</button>
+      </form>
+      <p class="text-[11px] text-zinc-500 text-center">Default Owner Login: <span class="text-zinc-300">6900906440</span> / <span class="text-zinc-300">admin123</span></p>
+    </div>
+
+    <!-- Authenticated Admin Panel -->
+    <div id="admin-panel-content" class="hidden space-y-8">
+      <!-- KPI Overview Cards -->
+      <div class="grid grid-cols-2 md:grid-cols-5 gap-4">
+        <div class="bg-card border border-white/10 p-5 rounded-2xl">
+          <p class="text-xs text-zinc-400">Total Bookings</p>
+          <p id="kpi-total" class="font-serif text-3xl font-bold text-white mt-1">0</p>
+        </div>
+        <div class="bg-card border border-white/10 p-5 rounded-2xl">
+          <p class="text-xs text-zinc-400">Pending</p>
+          <p id="kpi-pending" class="font-serif text-3xl font-bold text-amber-400 mt-1">0</p>
+        </div>
+        <div class="bg-card border border-white/10 p-5 rounded-2xl">
+          <p class="text-xs text-zinc-400">Confirmed</p>
+          <p id="kpi-confirmed" class="font-serif text-3xl font-bold text-emerald-400 mt-1">0</p>
+        </div>
+        <div class="bg-card border border-white/10 p-5 rounded-2xl">
+          <p class="text-xs text-zinc-400">Completed</p>
+          <p id="kpi-completed" class="font-serif text-3xl font-bold text-sky-400 mt-1">0</p>
+        </div>
+        <div class="bg-card border border-white/10 p-5 rounded-2xl col-span-2 md:col-span-1">
+          <p class="text-xs text-zinc-400">Est. Revenue</p>
+          <p id="kpi-revenue" class="font-serif text-3xl font-bold text-gold mt-1">₹0</p>
+        </div>
+      </div>
+
+      <!-- Admin Module Navigation Tabs -->
+      <div class="flex flex-wrap gap-2 border-b border-white/10 pb-4">
+        <button onclick="switchAdminTab('appointments')" class="admin-tab-btn px-4 py-2 rounded-xl bg-gold text-black font-bold text-xs">Appointments</button>
+        <button onclick="switchAdminTab('services')" class="admin-tab-btn px-4 py-2 rounded-xl bg-card text-zinc-300 text-xs font-semibold">Services & Pricing</button>
+        <button onclick="switchAdminTab('branches')" class="admin-tab-btn px-4 py-2 rounded-xl bg-card text-zinc-300 text-xs font-semibold">Branch & Website</button>
+        <button onclick="switchAdminTab('accounts')" class="admin-tab-btn px-4 py-2 rounded-xl bg-card text-zinc-300 text-xs font-semibold">Admin Accounts (Max 4)</button>
+      </div>
+
+      <!-- TAB 1: APPOINTMENT MANAGEMENT -->
+      <div id="admin-tab-appointments" class="bg-card border border-white/10 rounded-2xl p-6 space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <h3 class="font-serif text-2xl font-bold text-white">Appointment Management</h3>
+          <select id="admin-filter-status" onchange="renderAdminAppointments()" class="px-3.5 py-2 rounded-xl bg-obsidian border border-white/15 text-xs text-white">
+            <option value="ALL">All Statuses</option>
+            <option value="PENDING">Pending</option>
+            <option value="CONFIRMED">Confirmed</option>
+            <option value="COMPLETED">Completed</option>
+            <option value="CANCELLED">Cancelled</option>
+          </select>
+        </div>
+        <div id="admin-appointments-list" class="space-y-3"></div>
+      </div>
+
+      <!-- TAB 2: SERVICE MANAGEMENT -->
+      <div id="admin-tab-services" class="hidden space-y-6">
+        <form onsubmit="adminAddService(event)" class="bg-card border border-white/10 rounded-2xl p-6 space-y-4">
+          <h3 class="font-serif text-2xl font-bold text-white">Add New Salon Service</h3>
+          <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+            <input type="text" id="new-svc-name" required placeholder="Service Name" class="px-4 py-2.5 rounded-xl bg-obsidian border border-white/15 text-sm text-white" />
+            <select id="new-svc-cat" class="px-4 py-2.5 rounded-xl bg-obsidian border border-white/15 text-sm text-white">
+              <option value="Hair & Spa">Hair & Spa</option>
+              <option value="Skin & Facials">Skin & Facials</option>
+              <option value="Bridal & Makeup">Bridal & Makeup</option>
+              <option value="Waxing & Grooming">Waxing & Grooming</option>
+              <option value="Tanning Salon">Tanning Salon</option>
+            </select>
+            <input type="text" id="new-svc-price" required placeholder="Price label (e.g., ₹999)" class="px-4 py-2.5 rounded-xl bg-obsidian border border-white/15 text-sm text-white" />
+            <input type="number" id="new-svc-numprice" required placeholder="Numeric Price (e.g., 999)" class="px-4 py-2.5 rounded-xl bg-obsidian border border-white/15 text-sm text-white" />
+            <input type="text" id="new-svc-duration" required placeholder="Duration (e.g., 45 mins)" class="px-4 py-2.5 rounded-xl bg-obsidian border border-white/15 text-sm text-white" />
+            <input type="text" id="new-svc-desc" required placeholder="Short service description" class="sm:col-span-2 lg:col-span-3 px-4 py-2.5 rounded-xl bg-obsidian border border-white/15 text-sm text-white" />
+          </div>
+          <button type="submit" class="px-6 py-2.5 rounded-xl gold-gradient text-black font-bold text-xs uppercase">Add Service</button>
+        </form>
+
+        <div class="bg-card border border-white/10 rounded-2xl p-6">
+          <h3 class="font-serif text-xl font-bold text-white mb-4">Manage Existing Services</h3>
+          <div id="admin-services-list" class="space-y-2.5"></div>
+        </div>
+      </div>
+
+      <!-- TAB 3: BRANCH & WEBSITE MANAGEMENT -->
+      <div id="admin-tab-branches" class="hidden bg-card border border-white/10 rounded-2xl p-6 space-y-6">
+        <h3 class="font-serif text-2xl font-bold text-white">Doom Dooma Branch & Website Settings</h3>
+        <div id="admin-branches-editor" class="max-w-xl"></div>
+      </div>
+
+      <!-- TAB 4: ADMIN ACCOUNTS (STRICTLY MAX 4) -->
+      <div id="admin-tab-accounts" class="hidden grid lg:grid-cols-12 gap-6">
+        <div class="lg:col-span-5 bg-card border border-white/10 rounded-2xl p-6 space-y-4">
+          <div class="flex items-center justify-between">
+            <h3 class="font-serif text-xl font-bold text-white">Add Authorised Admin</h3>
+            <span id="admin-slot-badge" class="px-3 py-1 rounded-full bg-gold/15 text-gold text-xs font-bold">1 / 4 Used</span>
+          </div>
+          <p class="text-xs text-zinc-400">System security strictly enforces a maximum of <strong>4 authorised admin accounts</strong>.</p>
+          <div id="admin-cap-alert" class="hidden p-3 rounded-lg bg-amber-950/70 border border-amber-500/40 text-amber-200 text-xs"></div>
+          <form id="create-admin-form" onsubmit="createAdminAccount(event)" class="space-y-3">
+            <input type="text" id="new-admin-name" required placeholder="Staff / Manager Name" class="w-full px-4 py-2.5 rounded-xl bg-obsidian border border-white/15 text-sm text-white" />
+            <input type="text" id="new-admin-user" required placeholder="Login Phone / Username" class="w-full px-4 py-2.5 rounded-xl bg-obsidian border border-white/15 text-sm text-white" />
+            <input type="password" id="new-admin-pass" required placeholder="Password" class="w-full px-4 py-2.5 rounded-xl bg-obsidian border border-white/15 text-sm text-white" />
+            <button type="submit" id="create-admin-btn" class="w-full py-3 rounded-xl gold-gradient text-black font-bold text-xs uppercase">Create Admin Account</button>
+          </form>
+        </div>
+
+        <div class="lg:col-span-7 bg-card border border-white/10 rounded-2xl p-6 space-y-5">
+          <h3 class="font-serif text-xl font-bold text-white">Authorised Administrators (Max 4)</h3>
+          <div id="admin-accounts-list" class="space-y-2.5"></div>
+          <div class="pt-4 border-t border-white/10">
+            <h4 class="text-xs uppercase tracking-wider text-zinc-400 font-semibold mb-2">Recent Admin Activity Log</h4>
+            <div id="admin-audit-logs" class="space-y-1.5 text-xs text-zinc-400 max-h-40 overflow-y-auto"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="bg-charcoal border-t border-white/10 py-12 text-sm text-zinc-400">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid md:grid-cols-3 gap-8">
+      <div class="space-y-3">
+        <h3 class="font-serif text-2xl font-bold text-white">He & She A+ Professional Unisex Salon</h3>
+        <p class="text-xs leading-relaxed">
+          Family-friendly unisex salon and beauty parlour in Doom Dooma, established in 2019.
+        </p>
+        <p class="text-xs text-gold font-semibold">Open Daily • Closes 7 PM</p>
+      </div>
+      <div class="space-y-2">
+        <h4 class="text-white font-semibold uppercase text-xs tracking-wider">Quick Navigation</h4>
+        <ul class="space-y-1.5 text-xs">
+          <li><a href="#home" onclick="switchView('public')" class="hover:text-gold">Home</a></li>
+          <li><a href="#about" onclick="switchView('public')" class="hover:text-gold">About Us (Est. 2019)</a></li>
+          <li><a href="#services" onclick="switchView('public')" class="hover:text-gold">Services & Pricing</a></li>
+          <li><a href="#booking" onclick="switchView('public')" class="hover:text-gold">Online Appointment Booking</a></li>
+          <li><a href="#reviews" onclick="switchView('public')" class="hover:text-gold">Google Business Reviews</a></li>
+        </ul>
+      </div>
+      <div class="space-y-2">
+        <h4 class="text-white font-semibold uppercase text-xs tracking-wider">Doom Dooma Branch & Contact</h4>
+        <p class="text-xs">K P Road, Soleman Complex, Doom Dooma, Assam – 786151, India</p>
+        <p class="text-xs text-white font-semibold">Phone / WhatsApp: <a href="tel:06900906440" class="text-gold">069009 06440</a></p>
+      </div>
+    </div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-8 pt-6 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between text-xs text-zinc-500 gap-2">
+      <p>© 2019–2026 He & She A+ Professional Unisex Salon. All rights reserved.</p>
+      <p>K P Road, Soleman Complex, Doom Dooma, Assam – 786151</p>
+    </div>
+  </footer>
+
+  <!-- FLOATING WHATSAPP & BOOKING BUTTONS -->
+  <div class="fixed bottom-5 right-5 z-50 flex flex-col sm:flex-row items-end sm:items-center gap-2.5">
+    <a href="https://wa.me/916900906440?text=Hello%20He%20%26%20She%20A%2B%20Salon%20Doom%20Dooma%2C%20I%20want%20to%20book%20an%20appointment." target="_blank" rel="noopener" class="px-4 py-3 rounded-full bg-emerald-600 hover:bg-emerald-500 text-white font-semibold text-xs shadow-2xl flex items-center gap-2 transition">
+      <span>WhatsApp</span>
+    </a>
+    <a href="#booking" onclick="switchView('public')" class="px-5 py-3 rounded-full gold-gradient text-black font-bold text-xs uppercase tracking-wider shadow-2xl hover:opacity-95 transition">
+      Book Now
+    </a>
+  </div>
+
+  <!-- ==================== APPLICATION STATE & LOGIC ==================== -->
+  <script>
+    const INITIAL_SERVICES = [
+      { id: 'svc-1', name: 'Acne Treatments', category: 'Skin & Facials', priceLabel: 'From ₹900.00', price: 900, duration: '60 mins', featured: true, desc: 'Acne facials work best for people with comedonal acne, the type characterized by blackheads and whiteheads.' },
+      { id: 'svc-2', name: 'Balayage', category: 'Hair & Spa', priceLabel: 'From ₹1,999.00', price: 1999, duration: '120 mins', featured: true, desc: 'French Balayage professional 2-step technique — natural-looking custom hair color trend.' },
+      { id: 'svc-3', name: 'Hair Spa (20% Off)', category: 'Hair & Spa', priceLabel: '₹799 (20% off)', price: 799, duration: '45 mins', featured: true, desc: 'Deep nourishing hair and scalp spa therapy at a special 20% discounted price.' },
+      { id: 'svc-4', name: 'Hair Straightening (Special)', category: 'Hair & Spa', priceLabel: '₹2,999 only', price: 2999, duration: '150 mins', featured: true, desc: 'Professional sleek, smooth, and long-lasting hair straightening package.' },
+      { id: 'svc-5', name: 'Nanoplastia', category: 'Hair & Spa', priceLabel: '₹5,999 only', price: 5999, duration: '180 mins', featured: true, desc: 'Advanced restorative nanoplastia hair smoothing and shine treatment.' },
+      { id: 'svc-6', name: 'Brotox (Hair Botox)', category: 'Hair & Spa', priceLabel: '₹3,999', price: 3999, duration: '120 mins', featured: true, desc: 'Deep conditioning anti-frizz hair fiber repair and rejuvenation treatment.' },
+      { id: 'svc-7', name: 'Korean Hair Spa', category: 'Hair & Spa', priceLabel: 'Consult / Book', price: 1200, duration: '60 mins', featured: true, desc: 'Signature Korean scalp detox, steam therapy, and glass-hair hydration ritual.' },
+      { id: 'svc-8', name: 'Korean Facial', category: 'Tanning Salon', priceLabel: 'Consult / Book', price: 1500, duration: '60 mins', featured: true, desc: 'Glass-skin brightening and deep hydration Korean facial treatment.' },
+
+      { id: 'svc-9', name: 'Blowouts', category: 'Hair & Spa', priceLabel: 'Consult / Book', price: 500, duration: '30 mins', featured: false, desc: 'Voluminous, salon-finished blow-dry styling for every occasion.' },
+      { id: 'svc-10', name: 'Haircut', category: 'Hair & Spa', priceLabel: 'Consult / Book', price: 300, duration: '30 mins', featured: false, desc: 'Precision unisex haircuts tailored to face shape and personal style.' },
+      { id: 'svc-11', name: 'Hair Extensions', category: 'Hair & Spa', priceLabel: 'Consult / Book', price: 2500, duration: '90 mins', featured: false, desc: 'Natural-blend volume and length hair extension application.' },
+      { id: 'svc-12', name: 'Hairstyling', category: 'Hair & Spa', priceLabel: 'Consult / Book', price: 600, duration: '45 mins', featured: false, desc: 'Party, occasion, and editorial hairstyling for men and women.' },
+      { id: 'svc-13', name: 'Shampoo & Conditioning', category: 'Hair & Spa', priceLabel: 'Consult / Book', price: 250, duration: '25 mins', featured: false, desc: 'Refreshing salon hair wash with professional nourishing conditioner.' },
+      { id: 'svc-14', name: 'Hair Straightening', category: 'Hair & Spa', priceLabel: 'Consult / Book', price: 2999, duration: '150 mins', featured: false, desc: 'Permanent and semi-permanent silky hair straightening solutions.' },
+      { id: 'svc-15', name: 'Hairfall Treatment', category: 'Hair & Spa', priceLabel: 'Consult / Book', price: 1100, duration: '45 mins', featured: false, desc: 'Targeted root-strengthening scalp therapy to reduce hair fall.' },
+      { id: 'svc-16', name: 'Keratin Treatment', category: 'Hair & Spa', priceLabel: 'Consult / Book', price: 3499, duration: '150 mins', featured: false, desc: 'Protein-rich keratin infusion for frizz-free, manageable hair.' },
+      { id: 'svc-17', name: 'Hair Smoothening', category: 'Hair & Spa', priceLabel: 'Consult / Book', price: 2999, duration: '150 mins', featured: false, desc: 'Soft, natural-movement hair smoothening treatment.' },
+      { id: 'svc-18', name: 'Hair Rebonding', category: 'Hair & Spa', priceLabel: 'Consult / Book', price: 3499, duration: '180 mins', featured: false, desc: 'Pin-straight hair restructuring and bonding treatment.' },
+
+      { id: 'svc-19', name: 'Bridal Services', category: 'Bridal & Makeup', priceLabel: 'Custom Package', price: 8000, duration: '180 mins', featured: false, desc: 'Complete bridal hair, HD/airbrush makeup, draping, and pre-bridal prep.' },
+      { id: 'svc-20', name: 'Makeup', category: 'Bridal & Makeup', priceLabel: 'Consult / Book', price: 2000, duration: '75 mins', featured: false, desc: 'Flawless party, engagement, and evening makeup artistry.' },
+      { id: 'svc-21', name: 'Makeup Services', category: 'Bridal & Makeup', priceLabel: 'Consult / Book', price: 2500, duration: '90 mins', featured: false, desc: 'Customized professional makeup looks using premium skin-safe cosmetics.' },
+      { id: 'svc-22', name: 'Wedding & Event Preparation', category: 'Bridal & Makeup', priceLabel: 'Custom Package', price: 5000, duration: '150 mins', featured: false, desc: 'Full groom, bridal, and family makeover packages for weddings and events.' },
+
+      { id: 'svc-23', name: 'Facials', category: 'Skin & Facials', priceLabel: 'Consult / Book', price: 800, duration: '50 mins', featured: false, desc: 'Customized glow, cleanup, anti-tan, and rejuvenating facials.' },
+      { id: 'svc-24', name: 'Skin Care', category: 'Skin & Facials', priceLabel: 'Consult / Book', price: 900, duration: '45 mins', featured: false, desc: 'Complete skin analysis, cleanups, and hydrating skincare therapies.' },
+      { id: 'svc-25', name: 'Eyebrow Beautification', category: 'Skin & Facials', priceLabel: 'Consult / Book', price: 150, duration: '20 mins', featured: false, desc: 'Precision brow styling, tinting, and symmetry enhancement.' },
+      { id: 'svc-26', name: 'Eyebrow Shaping', category: 'Skin & Facials', priceLabel: 'Consult / Book', price: 80, duration: '15 mins', featured: false, desc: 'Clean, defined eyebrow shaping tailored to your facial structure.' },
+      { id: 'svc-27', name: 'Eyebrow Threading', category: 'Skin & Facials', priceLabel: 'Consult / Book', price: 50, duration: '15 mins', featured: false, desc: 'Gentle, hygienic eyebrow threading for sharp definition.' },
+      { id: 'svc-28', name: 'Eyelash Extensions', category: 'Skin & Facials', priceLabel: 'Consult / Book', price: 1500, duration: '75 mins', featured: false, desc: 'Lightweight, natural-to-glam eyelash extensions.' },
+
+      { id: 'svc-29', name: 'Body Waxing', category: 'Waxing & Grooming', priceLabel: 'Consult / Book', price: 800, duration: '45 mins', featured: false, desc: 'Smooth, gentle full-arm, full-leg, and body waxing.' },
+      { id: 'svc-30', name: 'Brazilian Waxing', category: 'Waxing & Grooming', priceLabel: 'Consult / Book', price: 1200, duration: '40 mins', featured: false, desc: 'Hygienic, sensitive-skin friendly Brazilian waxing care.' },
+      { id: 'svc-31', name: 'Waxing', category: 'Waxing & Grooming', priceLabel: 'Consult / Book', price: 400, duration: '30 mins', featured: false, desc: 'Rica and honey waxing options for silky smooth skin.' },
+      { id: 'svc-32', name: 'Hair Threading', category: 'Waxing & Grooming', priceLabel: 'Consult / Book', price: 100, duration: '20 mins', featured: false, desc: 'Upper lip, chin, forehead, and full-face threading.' },
+      { id: 'svc-33', name: 'Pedicure', category: 'Waxing & Grooming', priceLabel: 'Consult / Book', price: 600, duration: '45 mins', featured: false, desc: 'Relaxing foot soak, exfoliation, nail care, and massage.' },
+      { id: 'svc-34', name: 'Shaving', category: 'Waxing & Grooming', priceLabel: 'Consult / Book', price: 150, duration: '20 mins', featured: false, desc: 'Classic hot-towel clean shave and precision beard grooming.' }
+    ];
+
+    // ONLY DOOM DOOMA BRANCH
+    const INITIAL_BRANCHES = [
+      {
+        id: 'branch-doomdooma',
+        name: 'Doom Dooma Branch',
+        address: 'K P Road, Soleman Complex, Doom Dooma, Assam – 786151, India',
+        phone: '069009 06440',
+        whatsapp: '916900906440',
+        hours: 'Open Daily • Closes 7 PM'
+      }
+    ];
+
+    const INITIAL_ADMINS = [
+      { id: 'adm-1', name: 'Salon Owner (Super Admin)', username: '6900906440', password: 'admin123', role: 'SUPER_ADMIN' }
+    ];
+
+    const TIME_SLOTS = [
+      '09:30 AM', '10:00 AM', '10:30 AM', '11:00 AM', '11:30 AM',
+      '12:00 PM', '12:30 PM', '01:00 PM', '01:30 PM', '02:00 PM',
+      '02:30 PM', '03:00 PM', '03:30 PM', '04:00 PM', '04:30 PM',
+      '05:00 PM', '05:30 PM', '06:00 PM', '06:30 PM'
+    ];
+
+    function getStore(key, fallback) {
+      try {
+        const raw = localStorage.getItem(key);
+        return raw ? JSON.parse(raw) : fallback;
+      } catch {
+        return fallback;
+      }
+    }
+    function setStore(key, val) {
+      localStorage.setItem(key, JSON.stringify(val));
+    }
+
+    let services = getStore('hs_services_dd_v1', INITIAL_SERVICES);
+    let branches = getStore('hs_branches_dd_v1', INITIAL_BRANCHES);
+    let appointments = getStore('hs_appointments_dd_v1', []);
+    let admins = getStore('hs_admins_dd_v1', INITIAL_ADMINS);
+    let auditLogs = getStore('hs_audit_dd_v1', ['System initialized for Doom Dooma Branch.']);
+    let currentCategory = 'All';
+    let currentCustomer = getStore('hs_current_customer_dd', null);
+    let currentAdmin = getStore('hs_current_admin_dd', null);
+
+    function switchView(view) {
+      document.getElementById('public-view').classList.toggle('hidden', view !== 'public');
+      document.getElementById('customer-view').classList.toggle('hidden', view !== 'customer');
+      document.getElementById('admin-view').classList.toggle('hidden', view !== 'admin');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function toggleMobileMenu() {
+      document.getElementById('mobile-menu').classList.toggle('hidden');
+    }
+
+    function renderOffers() {
+      const offers = [
+        { tag: '20% OFF', title: 'Hair Spa Package', price: '₹799', desc: 'Deep scalp & hair nourishment ritual at 20% off.' },
+        { tag: 'SPECIAL OFFER', title: 'Hair Straightening', price: '₹2,999 only', desc: 'Sleek, shiny, frizz-free hair transformation.' },
+        { tag: 'SIGNATURE', title: 'Brotox Treatment', price: '₹3,999', desc: 'Intense anti-frizz hair restoration therapy.' },
+        { tag: 'PREMIUM', title: 'Nanoplastia', price: '₹5,999 only', desc: 'Long-lasting organic hair smoothing & shine.' }
+      ];
+      document.getElementById('offers-grid').innerHTML = offers.map(o => `
+        <div class="bg-card border border-gold/25 rounded-2xl p-6 flex flex-col justify-between space-y-4 hover:border-gold transition">
+          <div>
+            <span class="inline-block px-3 py-1 rounded-full bg-gold/15 text-gold text-[11px] font-bold uppercase tracking-wider">${o.tag}</span>
+            <h3 class="font-serif text-2xl font-bold text-white mt-3">${o.title}</h3>
+            <p class="text-2xl font-bold text-gold mt-1">${o.price}</p>
+            <p class="text-xs text-zinc-400 mt-2 leading-relaxed">${o.desc}</p>
+          </div>
+          <button onclick="quickBookService('${o.title}')" class="w-full py-2.5 rounded-xl border border-gold/40 text-gold hover:bg-gold hover:text-black font-semibold text-xs uppercase tracking-wider transition">
+            Claim & Book
+          </button>
+        </div>
+      `).join('');
+    }
+
+    function renderCategoryTabs() {
+      const categories = ['All', 'Hair & Spa', 'Skin & Facials', 'Bridal & Makeup', 'Waxing & Grooming', 'Tanning Salon'];
+      document.getElementById('category-tabs').innerHTML = categories.map(cat => `
+        <button
+          onclick="setCategory('${cat}')"
+          class="px-4 py-2 rounded-full text-xs font-semibold transition ${
+            currentCategory === cat
+              ? 'gold-gradient text-black font-bold'
+              : 'bg-card border border-white/10 text-zinc-300 hover:border-gold'
+          }">
+          ${cat}
+        </button>
+      `).join('');
+    }
+
+    function setCategory(cat) {
+      currentCategory = cat;
+      renderCategoryTabs();
+      renderServices();
+    }
+
+    function renderServices() {
+      const query = (document.getElementById('service-search')?.value || '').toLowerCase();
+      const filtered = services.filter(s => {
+        const matchCat = currentCategory === 'All' || s.category === currentCategory;
+        const matchQuery = s.name.toLowerCase().includes(query) || s.desc.toLowerCase().includes(query) || s.category.toLowerCase().includes(query);
+        return matchCat && matchQuery;
+      });
+
+      document.getElementById('services-grid').innerHTML = filtered.length ? filtered.map(s => `
+        <div class="bg-card border border-white/10 hover:border-gold/50 rounded-2xl p-6 flex flex-col justify-between space-y-4 transition">
+          <div class="space-y-2.5">
+            <div class="flex items-center justify-between gap-2">
+              <span class="text-[11px] uppercase tracking-wider text-gold font-semibold">${s.category}</span>
+              <span class="text-xs text-zinc-400 bg-obsidian px-2.5 py-1 rounded-full border border-white/5">⏱ ${s.duration}</span>
+            </div>
+            <h3 class="font-serif text-2xl font-bold text-white">${s.name}</h3>
+            <p class="text-xs text-zinc-400 leading-relaxed">${s.desc}</p>
+          </div>
+          <div class="pt-4 border-t border-white/10 flex items-center justify-between gap-3">
+            <div>
+              <span class="text-[10px] uppercase text-zinc-500 block">Price</span>
+              <span class="text-base font-bold text-gold">${s.priceLabel}</span>
+            </div>
+            <button onclick="selectServiceAndBook('${s.id}')" class="px-5 py-2.5 rounded-xl gold-gradient text-black font-bold text-xs uppercase tracking-wider hover:opacity-95 transition">
+              Book Now
+            </button>
+          </div>
+        </div>
+      `).join('') : `<p class="text-zinc-400 text-sm col-span-full text-center py-8">No services matched your search.</p>`;
+    }
+
+    function selectServiceAndBook(serviceId) {
+      const select = document.getElementById('book-service');
+      if (select) select.value = serviceId;
+      document.getElementById('booking').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    function quickBookService(keyword) {
+      const match = services.find(s => s.name.toLowerCase().includes(keyword.toLowerCase().split(' ')[0]));
+      if (match) selectServiceAndBook(match.id);
+      else document.getElementById('booking').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    function populateBookingDropdowns() {
+      const branchSel = document.getElementById('book-branch');
+      const svcSel = document.getElementById('book-service');
+      const dateInput = document.getElementById('book-date');
+
+      branchSel.innerHTML = branches.map(b => `<option value="${b.id}">${b.name} — K P Road, Soleman Complex</option>`).join('');
+      svcSel.innerHTML = services.map(s => `<option value="${s.id}">${s.name} — ${s.priceLabel} (${s.duration})</option>`).join('');
+
+      const today = new Date().toISOString().split('T')[0];
+      dateInput.min = today;
+      if (!dateInput.value) dateInput.value = today;
+      renderTimeSlots();
+    }
+
+    function renderTimeSlots() {
+      const branchId = document.getElementById('book-branch').value;
+      const date = document.getElementById('book-date').value;
+      const selectedSlot = document.getElementById('book-slot').value;
+
+      const bookedSlots = new Set(
+        appointments
+          .filter(a => a.branchId === branchId && a.date === date && (a.status === 'PENDING' || a.status === 'CONFIRMED'))
+          .map(a => a.timeSlot)
+      );
+
+      document.getElementById('slots-container').innerHTML = TIME_SLOTS.map(slot => {
+        const isTaken = bookedSlots.has(slot);
+        const isSelected = selectedSlot === slot && !isTaken;
+        return `
+          <button
+            type="button"
+            ${isTaken ? 'disabled' : ''}
+            onclick="chooseTimeSlot('${slot}')"
+            class="py-2.5 px-2 rounded-xl text-xs font-semibold border transition ${
+              isTaken
+                ? 'bg-obsidian/40 border-white/5 text-zinc-600 line-through cursor-not-allowed'
+                : isSelected
+                ? 'gold-gradient text-black border-gold font-bold'
+                : 'bg-obsidian border-white/15 text-zinc-200 hover:border-gold'
+            }">
+            ${slot}
+          </button>
+        `;
+      }).join('');
+    }
+
+    function chooseTimeSlot(slot) {
+      document.getElementById('book-slot').value = slot;
+      renderTimeSlots();
+    }
+
+    function submitBooking(e) {
+      e.preventDefault();
+      const alertBox = document.getElementById('booking-alert');
+      alertBox.classList.add('hidden');
+
+      const name = document.getElementById('book-name').value.trim();
+      const phone = document.getElementById('book-phone').value.trim();
+      const branchId = document.getElementById('book-branch').value;
+      const serviceId = document.getElementById('book-service').value;
+      const date = document.getElementById('book-date').value;
+      const timeSlot = document.getElementById('book-slot').value;
+      const notes = document.getElementById('book-notes').value.trim();
+
+      if (!timeSlot) {
+        alertBox.textContent = 'Please select an available time slot before confirming.';
+        alertBox.className = 'p-4 rounded-xl text-sm bg-red-950/70 border border-red-500/40 text-red-200';
+        return;
+      }
+
+      const conflict = appointments.find(
+        a => a.branchId === branchId && a.date === date && a.timeSlot === timeSlot && (a.status === 'PENDING' || a.status === 'CONFIRMED')
+      );
+      if (conflict) {
+        alertBox.textContent = 'Sorry, this time slot was just reserved. Please pick another available slot.';
+        alertBox.className = 'p-4 rounded-xl text-sm bg-red-950/70 border border-red-500/40 text-red-200';
+        renderTimeSlots();
+        return;
+      }
+
+      const branchObj = branches.find(b => b.id === branchId);
+      const serviceObj = services.find(s => s.id === serviceId);
+      const code = 'HS-' + new Date().getFullYear() + '-' + Math.floor(1000 + Math.random() * 9000);
+
+      const newBooking = {
+        id: 'apt-' + Date.now(),
+        code,
+        customerName: name,
+        customerPhone: phone,
+        branchId,
+        branchName: branchObj.name,
+        serviceId,
+        serviceName: serviceObj.name,
+        priceLabel: serviceObj.priceLabel,
+        price: serviceObj.price || 0,
+        date,
+        timeSlot,
+        notes,
+        status: 'PENDING',
+        createdAt: new Date().toLocaleString()
+      };
+
+      appointments.unshift(newBooking);
+      setStore('hs_appointments_dd_v1', appointments);
+      document.getElementById('book-slot').value = '';
+      renderTimeSlots();
+
+      document.getElementById('receipt-code').textContent = code;
+      document.getElementById('receipt-details').innerHTML = `
+        <p><span class="text-zinc-400">Name:</span> <strong>${name}</strong> (${phone})</p>
+        <p><span class="text-zinc-400">Branch:</span> <strong>${branchObj.name}</strong></p>
+        <p><span class="text-zinc-400">Service:</span> <strong>${serviceObj.name}</strong> (${serviceObj.priceLabel})</p>
+        <p><span class="text-zinc-400">Date & Time:</span> <strong>${date} at ${timeSlot}</strong></p>
+        <p><span class="text-zinc-400">Status:</span> <span class="text-amber-400 font-bold">PENDING CONFIRMATION</span></p>
+      `;
+
+      const waText = encodeURIComponent(
+        `Hello He & She A+ Professional Unisex Salon (Doom Dooma),\n` +
+        `New Online Booking Request:\n` +
+        `• Booking ID: ${code}\n` +
+        `• Name: ${name}\n` +
+        `• Service: ${serviceObj.name} (${serviceObj.priceLabel})\n` +
+        `• Date & Time: ${date} at ${timeSlot}\n` +
+        `Please confirm my appointment.`
+      );
+      document.getElementById('receipt-whatsapp-btn').href = `https://wa.me/${branchObj.whatsapp}?text=${waText}`;
+      document.getElementById('booking-receipt').classList.remove('hidden');
+      document.getElementById('booking-receipt').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    function resetBookingForm() {
+      document.getElementById('booking-form').reset();
+      document.getElementById('booking-receipt').classList.add('hidden');
+      populateBookingDropdowns();
+    }
+
+    function renderBranches() {
+      document.getElementById('branches-grid').innerHTML = branches.map(b => `
+        <div class="bg-card border border-gold/25 rounded-3xl p-8 space-y-5 h-full flex flex-col justify-between">
+          <div class="space-y-4">
+            <div class="flex items-center justify-between">
+              <span class="px-3 py-1 rounded-full bg-gold/15 text-gold text-xs font-bold uppercase">Salon Location</span>
+              <span class="text-xs text-emerald-400 font-semibold">${b.hours}</span>
+            </div>
+            <h3 class="font-serif text-3xl font-bold text-white">${b.name}</h3>
+            <p class="text-sm text-zinc-300 leading-relaxed">${b.address}</p>
+            <p class="text-sm text-zinc-300">Phone: <a href="tel:${b.phone.replace(/\s+/g, '')}" class="text-gold font-semibold">${b.phone}</a></p>
+          </div>
+          <div class="flex flex-wrap gap-3 pt-4 border-t border-white/10">
+            <a href="#booking" class="px-5 py-3 rounded-xl gold-gradient text-black font-bold text-xs uppercase tracking-wider">Book Appointment</a>
+            <a href="https://wa.me/${b.whatsapp}" target="_blank" rel="noopener" class="px-5 py-3 rounded-xl bg-emerald-600/20 border border-emerald-500/40 text-emerald-300 text-xs font-semibold">WhatsApp Salon</a>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    // CUSTOMER DASHBOARD
+    function openCustomerPortal() {
+      switchView('customer');
+      renderCustomerDashboard();
+    }
+
+    function customerLogin(e) {
+      e.preventDefault();
+      const name = document.getElementById('cust-login-name').value.trim();
+      const phone = document.getElementById('cust-login-phone').value.trim();
+      currentCustomer = { name, phone };
+      setStore('hs_current_customer_dd', currentCustomer);
+      renderCustomerDashboard();
+    }
+
+    function customerLogout() {
+      currentCustomer = null;
+      localStorage.removeItem('hs_current_customer_dd');
+      renderCustomerDashboard();
+    }
+
+    function cancelCustomerBooking(id) {
+      appointments = appointments.map(a => a.id === id ? { ...a, status: 'CANCELLED' } : a);
+      setStore('hs_appointments_dd_v1', appointments);
+      renderCustomerDashboard();
+      renderTimeSlots();
+    }
+
+    function renderCustomerDashboard() {
+      const authBox = document.getElementById('customer-auth-box');
+      const dashBox = document.getElementById('customer-dashboard-content');
+      const logoutBtn = document.getElementById('cust-logout-btn');
+
+      if (!currentCustomer) {
+        authBox.classList.remove('hidden');
+        dashBox.classList.add('hidden');
+        logoutBtn.classList.add('hidden');
+        return;
+      }
+
+      authBox.classList.add('hidden');
+      dashBox.classList.remove('hidden');
+      logoutBtn.classList.remove('hidden');
+
+      document.getElementById('cust-profile-name').textContent = currentCustomer.name;
+      document.getElementById('cust-profile-phone').textContent = currentCustomer.phone;
+
+      const myBookings = appointments.filter(a => a.customerPhone.includes(currentCustomer.phone) || currentCustomer.phone.includes(a.customerPhone));
+      const upcoming = myBookings.filter(a => a.status === 'PENDING' || a.status === 'CONFIRMED');
+
+      document.getElementById('cust-upcoming-count').textContent = upcoming.length;
+      document.getElementById('cust-total-count').textContent = myBookings.length;
+
+      document.getElementById('cust-appointments-list').innerHTML = myBookings.length ? myBookings.map(a => `
+        <div class="p-4 rounded-xl bg-obsidian border border-white/10 flex flex-wrap items-center justify-between gap-4">
+          <div>
+            <p class="text-xs font-mono text-gold">${a.code} • ${a.branchName}</p>
+            <p class="font-bold text-white text-base">${a.serviceName} <span class="text-gold text-xs">(${a.priceLabel})</span></p>
+            <p class="text-xs text-zinc-400">${a.date} at ${a.timeSlot}</p>
+          </div>
+          <div class="flex items-center gap-3">
+            <span class="px-3 py-1 rounded-full text-xs font-bold ${
+              a.status === 'CONFIRMED' ? 'bg-emerald-500/20 text-emerald-300' :
+              a.status === 'COMPLETED' ? 'bg-sky-500/20 text-sky-300' :
+              a.status === 'CANCELLED' ? 'bg-red-500/20 text-red-300' :
+              'bg-amber-500/20 text-amber-300'
+            }">${a.status}</span>
+            ${(a.status === 'PENDING' || a.status === 'CONFIRMED') ? `
+              <button onclick="cancelCustomerBooking('${a.id}')" class="px-3 py-1.5 rounded-lg border border-red-500/40 text-red-300 text-xs hover:bg-red-500/20">Cancel</button>
+            ` : ''}
+          </div>
+        </div>
+      `).join('') : `<p class="text-sm text-zinc-400">No appointments found for ${currentCustomer.phone}. Book your first appointment on the home page!</p>`;
+    }
+
+    // ADMIN DASHBOARD (MAX 4 ADMINS)
+    function openAdminPortal() {
+      switchView('admin');
+      renderAdminPanel();
+    }
+
+    function adminLogin(e) {
+      e.preventDefault();
+      const user = document.getElementById('admin-user-input').value.trim();
+      const pass = document.getElementById('admin-pass-input').value.trim();
+      const errBox = document.getElementById('admin-login-error');
+
+      const found = admins.find(a => a.username === user && a.password === pass);
+      if (!found) {
+        errBox.textContent = 'Access Denied: Invalid credentials or unauthorised account.';
+        errBox.classList.remove('hidden');
+        return;
+      }
+
+      errBox.classList.add('hidden');
+      currentAdmin = found;
+      setStore('hs_current_admin_dd', currentAdmin);
+      logAdminAction(`${found.name} logged into Admin Panel.`);
+      renderAdminPanel();
+    }
+
+    function adminLogout() {
+      currentAdmin = null;
+      localStorage.removeItem('hs_current_admin_dd');
+      renderAdminPanel();
+    }
+
+    function logAdminAction(msg) {
+      auditLogs.unshift(`[${new Date().toLocaleTimeString()}] ${msg}`);
+      if (auditLogs.length > 30) auditLogs.pop();
+      setStore('hs_audit_dd_v1', auditLogs);
+    }
+
+    function switchAdminTab(tab) {
+      ['appointments', 'services', 'branches', 'accounts'].forEach(t => {
+        document.getElementById(`admin-tab-${t}`).classList.toggle('hidden', t !== tab);
+      });
+    }
+
+    function renderAdminPanel() {
+      const loginBox = document.getElementById('admin-login-box');
+      const panelBox = document.getElementById('admin-panel-content');
+      const logoutBtn = document.getElementById('admin-logout-btn');
+
+      if (!currentAdmin) {
+        loginBox.classList.remove('hidden');
+        panelBox.classList.add('hidden');
+        logoutBtn.classList.add('hidden');
+        return;
+      }
+
+      loginBox.classList.add('hidden');
+      panelBox.classList.remove('hidden');
+      logoutBtn.classList.remove('hidden');
+
+      document.getElementById('kpi-total').textContent = appointments.length;
+      document.getElementById('kpi-pending').textContent = appointments.filter(a => a.status === 'PENDING').length;
+      document.getElementById('kpi-confirmed').textContent = appointments.filter(a => a.status === 'CONFIRMED').length;
+      document.getElementById('kpi-completed').textContent = appointments.filter(a => a.status === 'COMPLETED').length;
+      const rev = appointments.filter(a => a.status === 'COMPLETED' || a.status === 'CONFIRMED').reduce((sum, a) => sum + (Number(a.price) || 0), 0);
+      document.getElementById('kpi-revenue').textContent = '₹' + rev.toLocaleString('en-IN');
+
+      renderAdminAppointments();
+      renderAdminServices();
+      renderAdminBranches();
+      renderAdminAccounts();
+    }
+
+    function updateAppointmentStatus(id, newStatus) {
+      appointments = appointments.map(a => a.id === id ? { ...a, status: newStatus } : a);
+      setStore('hs_appointments_dd_v1', appointments);
+      logAdminAction(`${currentAdmin.name} updated booking ${id} to ${newStatus}.`);
+      renderAdminPanel();
+      renderTimeSlots();
+    }
+
+    function renderAdminAppointments() {
+      const filter = document.getElementById('admin-filter-status').value;
+      const list = filter === 'ALL' ? appointments : appointments.filter(a => a.status === filter);
+
+      document.getElementById('admin-appointments-list').innerHTML = list.length ? list.map(a => `
+        <div class="p-4 rounded-xl bg-obsidian border border-white/10 flex flex-wrap items-center justify-between gap-4">
+          <div class="space-y-1">
+            <p class="text-xs font-mono text-gold">${a.code} • ${a.branchName}</p>
+            <p class="font-bold text-white">${a.customerName} (${a.customerPhone})</p>
+            <p class="text-xs text-zinc-300">${a.serviceName} (${a.priceLabel}) — <strong>${a.date} at ${a.timeSlot}</strong></p>
+            ${a.notes ? `<p class="text-xs text-zinc-500">Note: ${a.notes}</p>` : ''}
+          </div>
+          <div class="flex flex-wrap items-center gap-2">
+            <span class="px-2.5 py-1 rounded-full text-xs font-bold bg-white/10 text-gold">${a.status}</span>
+            <button onclick="updateAppointmentStatus('${a.id}', 'CONFIRMED')" class="px-3 py-1.5 rounded-lg bg-emerald-600/20 text-emerald-300 text-xs font-semibold">Confirm</button>
+            <button onclick="updateAppointmentStatus('${a.id}', 'COMPLETED')" class="px-3 py-1.5 rounded-lg bg-sky-600/20 text-sky-300 text-xs font-semibold">Complete</button>
+            <button onclick="updateAppointmentStatus('${a.id}', 'CANCELLED')" class="px-3 py-1.5 rounded-lg bg-red-600/20 text-red-300 text-xs font-semibold">Cancel</button>
+          </div>
+        </div>
+      `).join('') : `<p class="text-sm text-zinc-400">No appointments in this category yet.</p>`;
+    }
+
+    function adminAddService(e) {
+      e.preventDefault();
+      const newSvc = {
+        id: 'svc-' + Date.now(),
+        name: document.getElementById('new-svc-name').value.trim(),
+        category: document.getElementById('new-svc-cat').value,
+        priceLabel: document.getElementById('new-svc-price').value.trim(),
+        price: Number(document.getElementById('new-svc-numprice').value) || 0,
+        duration: document.getElementById('new-svc-duration').value.trim(),
+        desc: document.getElementById('new-svc-desc').value.trim(),
+        featured: false
+      };
+      services.unshift(newSvc);
+      setStore('hs_services_dd_v1', services);
+      logAdminAction(`${currentAdmin.name} added service "${newSvc.name}" (${newSvc.priceLabel}).`);
+      e.target.reset();
+      renderServices();
+      populateBookingDropdowns();
+      renderAdminServices();
+    }
+
+    function adminDeleteService(id) {
+      const target = services.find(s => s.id === id);
+      services = services.filter(s => s.id !== id);
+      setStore('hs_services_dd_v1', services);
+      logAdminAction(`${currentAdmin.name} deleted service "${target?.name}".`);
+      renderServices();
+      populateBookingDropdowns();
+      renderAdminServices();
+    }
+
+    function renderAdminServices() {
+      document.getElementById('admin-services-list').innerHTML = services.map(s => `
+        <div class="p-3.5 rounded-xl bg-obsidian border border-white/10 flex items-center justify-between gap-4">
+          <div>
+            <p class="font-semibold text-white text-sm">${s.name} <span class="text-gold">(${s.priceLabel})</span></p>
+            <p class="text-xs text-zinc-400">${s.category} • ${s.duration}</p>
+          </div>
+          <button onclick="adminDeleteService('${s.id}')" class="px-3 py-1.5 rounded-lg bg-red-500/20 text-red-300 text-xs font-semibold">Delete</button>
+        </div>
+      `).join('');
+    }
+
+    function renderAdminBranches() {
+      document.getElementById('admin-branches-editor').innerHTML = branches.map((b, idx) => `
+        <div class="p-5 rounded-xl bg-obsidian border border-white/10 space-y-3">
+          <h4 class="font-serif text-xl font-bold text-gold">${b.name}</h4>
+          <div>
+            <label class="text-xs text-zinc-400">Address</label>
+            <input type="text" value="${b.address}" onchange="updateBranchField(${idx}, 'address', this.value)" class="w-full mt-1 px-3 py-2 rounded-lg bg-card border border-white/15 text-xs text-white" />
+          </div>
+          <div>
+            <label class="text-xs text-zinc-400">Phone</label>
+            <input type="text" value="${b.phone}" onchange="updateBranchField(${idx}, 'phone', this.value)" class="w-full mt-1 px-3 py-2 rounded-lg bg-card border border-white/15 text-xs text-white" />
+          </div>
+          <div>
+            <label class="text-xs text-zinc-400">Business Hours</label>
+            <input type="text" value="${b.hours}" onchange="updateBranchField(${idx}, 'hours', this.value)" class="w-full mt-1 px-3 py-2 rounded-lg bg-card border border-white/15 text-xs text-white" />
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function updateBranchField(index, field, value) {
+      branches[index][field] = value;
+      setStore('hs_branches_dd_v1', branches);
+      logAdminAction(`${currentAdmin.name} updated ${branches[index].name} (${field}).`);
+      renderBranches();
+      populateBookingDropdowns();
+    }
+
+    function createAdminAccount(e) {
+      e.preventDefault();
+      const alertEl = document.getElementById('admin-cap-alert');
+      alertEl.classList.add('hidden');
+
+      if (admins.length >= 4) {
+        alertEl.textContent = 'Maximum limit of 4 authorised admin accounts reached. Remove an existing admin before adding another.';
+        alertEl.classList.remove('hidden');
+        return;
+      }
+
+      const name = document.getElementById('new-admin-name').value.trim();
+      const username = document.getElementById('new-admin-user').value.trim();
+      const password = document.getElementById('new-admin-pass').value.trim();
+
+      if (admins.some(a => a.username === username)) {
+        alertEl.textContent = 'An admin account with this username/phone already exists.';
+        alertEl.classList.remove('hidden');
+        return;
+      }
+
+      admins.push({ id: 'adm-' + Date.now(), name, username, password, role: 'ADMIN' });
+      setStore('hs_admins_dd_v1', admins);
+      logAdminAction(`${currentAdmin.name} created admin account for ${name} (${admins.length}/4 slots used).`);
+      e.target.reset();
+      renderAdminAccounts();
+    }
+
+    function deleteAdminAccount(id) {
+      if (admins.length <= 1) return;
+      const target = admins.find(a => a.id === id);
+      admins = admins.filter(a => a.id !== id);
+      setStore('hs_admins_dd_v1', admins);
+      logAdminAction(`${currentAdmin.name} removed admin account (${target?.name}).`);
+      renderAdminAccounts();
+    }
+
+    function renderAdminAccounts() {
+      document.getElementById('admin-slot-badge').textContent = `${admins.length} / 4 Used`;
+      const btn = document.getElementById('create-admin-btn');
+      if (admins.length >= 4) {
+        btn.disabled = true;
+        btn.textContent = 'Maximum 4 Admins Reached';
+        btn.classList.add('opacity-50', 'cursor-not-allowed');
+      } else {
+        btn.disabled = false;
+        btn.textContent = 'Create Admin Account';
+        btn.classList.remove('opacity-50', 'cursor-not-allowed');
+      }
+
+      document.getElementById('admin-accounts-list').innerHTML = admins.map(a => `
+        <div class="p-3.5 rounded-xl bg-obsidian border border-white/10 flex items-center justify-between">
+          <div>
+            <p class="font-semibold text-white text-sm">${a.name} <span class="text-[10px] px-2 py-0.5 rounded bg-gold/20 text-gold ml-1">${a.role}</span></p>
+            <p class="text-xs text-zinc-400">Login ID: ${a.username}</p>
+          </div>
+          ${a.role !== 'SUPER_ADMIN' ? `<button onclick="deleteAdminAccount('${a.id}')" class="px-3 py-1 rounded-lg bg-red-500/20 text-red-300 text-xs">Remove</button>` : '<span class="text-[11px] text-zinc-500">Primary Owner</span>'}
+        </div>
+      `).join('');
+
+      document.getElementById('admin-audit-logs').innerHTML = auditLogs.map(l => `<p>• ${l}</p>`).join('');
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+      renderOffers();
+      renderCategoryTabs();
+      renderServices();
+      renderBranches();
+      populateBookingDropdowns();
+    });
+  </script>
+</body>
+</html>
